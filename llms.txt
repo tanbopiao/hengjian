@@ -1,0 +1,38 @@
+# 衡鉴（hengjian）— tensorzero 收编版
+
+> 衡鉴 — 收编存档与社区延续版 of tensorzero/tensorzero (TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observ)
+
+## About
+
+- Upstream project: https://github.com/tensorzero/tensorzero
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: Apache-2.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- ci/
+- clients/
+- crates/
+- docs/
+- examples/
+- for-agents/
+- scripts/
+- ui/
+
+## Key files
+- .dockerignore
+- .gitignore
+- .oxfmtrc.json
+- .pre-commit-config.yaml
+- .python-version
+- ACKNOWLEDGMENTS.md
+- AGENTS.md
+- CITATION.cff
+- CLA.md
+- CLAUDE.md
